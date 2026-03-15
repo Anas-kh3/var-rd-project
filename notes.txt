@@ -1,0 +1,28 @@
+# Repo mapping
+
+## Dataset loading
+- file:
+- function/class:
+
+Baseline fusion found:
+- Type: mean / max / concat / other
+- Input shape:
+- Output shape:
+- File:
+- Why this matters:
+
+## Model definition
+- file:
+- function/class:
+
+## Fusion module
+- file:
+- function/class:
+
+## Training script
+- file:
+- function/class:
+
+## Evaluation
+- file:
+- function/class:
